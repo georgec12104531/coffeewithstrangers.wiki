@@ -1,6 +1,6 @@
 Welcome to the coffeewithstrangers wiki!
 
-+ [MVP List]()
++ [MVP List](https://github.com/georgec12104531/coffeewithstrangers/wiki/MVP)
 + [Schema]()
 + [Sample State]()
 + [Components Hierarchy]()
