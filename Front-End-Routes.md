@@ -8,15 +8,15 @@
 * /signup
   * SessionForm
 * /dashboard
-  * CoffeetimesIndex
-* /coffeetime/new
+  * CoffeetimeIndex
+* /coffeetimes/new
   * CoffeetimeForm
-* /coffeetime/:coffeetimeId
+* /coffeetimes/:coffeetimeId
   * CoffeetimeShow
-* /coffeetime/:coffeetimeId/edit
+* /coffeetimes/:coffeetimeId/edit
   * CoffeetimeForm 
 
 Profile
 ???
-* /user/:userId
+* /users/:userId
   * CoffeeTimeIndex
