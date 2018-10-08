@@ -1,0 +1,14 @@
+## 1. Hosting on Heroku
+## 2. New User Login, New User Sign Up, Demo Login (3 Days)
+* Users can sign-in, sign-out, logout
+* Users can use a demo-login
+* Users aren't able to join/host a coffee-time without being logged in
+## 3. Join a coffee-time
+* Logged in users can join a coffee-time
+## 4. Logged in users can host a coffee-time
+* Users can create new coffee-time
+## 5. Use Google Api to search coffee-time based on location
+## 6. Coffee time Dashboard
+* All users can filter of all coffee-times based on location of city
+
+
