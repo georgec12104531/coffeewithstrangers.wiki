@@ -12,7 +12,7 @@ updated_at|	datetime|	not null|
 
 
 
-Event
+Coffeetime
 
 | column name  | data type | details | 
 |--------------|-----------|---------|
