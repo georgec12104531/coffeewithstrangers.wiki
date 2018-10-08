@@ -8,7 +8,7 @@
 ## 4. Logged in users can host a coffee-time (2 Days)
 * Users can create new coffee-time
 ## 5. Use Google Api to search coffee-time based on location (2 Days)
-## 6. Coffee time Dashboard
-* All users can filter of all coffee-times based on location of city (2 Days)
+## 6. Coffee time Dashboard (2 Days)
+* All users can filter of all coffee-times based on location of city 
 
 
