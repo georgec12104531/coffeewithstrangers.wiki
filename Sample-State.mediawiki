@@ -1,11 +1,9 @@
-Seed-state taken from teawithstangers.com(Liz)
 
-{
   entities: {
     event: {
       1: {
         id: 1,
-        body: "Remember when your mom or dad told you not to talk to strangers? Let’s forget that for the next 2 hours... ",
+        body: "My mom and dad said not to talk to strangers...but here I am...",
         hostId: 1,
       },
       2: {
@@ -35,7 +33,7 @@ Seed-state taken from teawithstangers.com(Liz)
         imgUrl: "jkl.jpg"
       }
     }
-  },
+  }
 
  ui: ? 
  error: ?
