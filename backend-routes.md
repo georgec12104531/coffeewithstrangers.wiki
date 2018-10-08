@@ -9,7 +9,7 @@
 * coffeetime
   * GET /api/coffeetimes - returns index of coffeetimes 
   * GET /api/coffeetimes/:id - returns specific coffeetime event
-  * POST /api/chirps - creates a coffeetime event
-  * PATCH /api/chirps/:id - edit a coffeetime event
-  * DELETE /api/chirps/:id - remove a chirp
+  * POST /api/coffeetimes - creates a coffeetime event
+  * PATCH /api/coffeetimes/:id - edit a coffeetime event
+  * DELETE /api/coffeetimes/:id - remove a coffeetime event
 
