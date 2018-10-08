@@ -7,7 +7,7 @@
   * SessionForm
 * /signup
   * SessionForm
-* /dashboard
+* /coffeetimes
   * CoffeetimeIndex
 * /coffeetimes/new
   * CoffeetimeForm
