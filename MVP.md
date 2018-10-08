@@ -5,10 +5,10 @@
 * Users aren't able to join/host a coffee-time without being logged in
 ## 3. Join a coffee-time (1 Day)
 * Logged in users can join a coffee-time
-## 4. Logged in users can host a coffee-time (2)
+## 4. Logged in users can host a coffee-time (2 Days)
 * Users can create new coffee-time
-## 5. Use Google Api to search coffee-time based on location (2)
+## 5. Use Google Api to search coffee-time based on location (2 Days)
 ## 6. Coffee time Dashboard
-* All users can filter of all coffee-times based on location of city (2)
+* All users can filter of all coffee-times based on location of city (2 Days)
 
 
