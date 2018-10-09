@@ -19,7 +19,7 @@
 |--------------|-----------|---------------------------------------|
 |id	       |integer    |not null, primary key                  |
 |description   |string	   |not null                               |
-|host_id       |integer	   |not null, indexed, foreign key         |
+|host_id       |integer	   |not null, indexed, foreign key, unique |
 |guest_id      |integer    |not null, indexed, foreign key         |
 |location_id   |integer    |not null, indexed, foreign key, unique |
 |created_at    |datetime   |not null                               |
