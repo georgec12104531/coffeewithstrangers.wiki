@@ -1,6 +1,6 @@
 
   entities: {
-    event: {
+    events: {
       1: {
         id: 1,
         body: "My mom and dad said not to talk to strangers...but here I am...",
