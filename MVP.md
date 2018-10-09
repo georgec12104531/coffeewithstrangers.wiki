@@ -1,4 +1,4 @@
-coffeewithstrangers, is coffee, with up to five strangers at a cafe. 
+## coffeewithstrangers, is coffee, with up to five strangers at a cafe. 
 
 
 ## 1. Hosting on Heroku
