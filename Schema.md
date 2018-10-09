@@ -2,9 +2,9 @@
 
 | column name     | data type | details                | 
 |-----------------|-----------|------------------------|
-|   id            |integer    |not null, primary key   |   
-| username        |string     |not null, unique        |
-| password_digest |string     |not null                | 
+|id               |integer    |not null, primary key   |   
+|username         |string     |not null, unique        |
+|password_digest  |string     |not null                | 
 |session_token	  |string     |not null, unique        |
 |created_at	  |datetime   |not null                |
 |updated_at       |datetime   |not null                |
@@ -13,7 +13,7 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `coffee-times`
+## `event`
 
 | column name  | data type | details | 
 |--------------|-----------|---------------------------------------|
@@ -38,11 +38,11 @@
 |id            |integer    |not null, primary key                  | 
 |host_id       |integer    |not null, foreign key                  |
 |guest_id      |integer    |not null, foreign key                  |
-|coffeetime_id |integer    |not null, foreign key                  |
+|event_id      |integer    |not null, foreign key                  |
 
 * index on `host_id`
 * index on `guest_id`
-* index on `coffeetime_id`
+* index on `event_id`
 * `host_id references `users`
 * `guest_id references `users`
-* `coffeetime_id` references `coffee-times`
+* `event_id` references `events`
