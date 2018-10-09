@@ -21,5 +21,6 @@ Coffeetime
 |id	|integer|	not null, primary key|
 |body|	string	|not null|
 |host_id|	integer	|not null, indexed, foreign key|
+|location_id| integer| not null, indexed, foreign key|
 |created_at	|datetime|	not null|
 |updated_at|	datetime|	not null|
