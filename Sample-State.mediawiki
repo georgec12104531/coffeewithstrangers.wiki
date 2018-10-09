@@ -33,11 +33,13 @@
         imgUrl: "jkl.jpg"
       }
     }
-  }
-
- ui: ? 
- error: ?
- session: ? 
-
-
-
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    coffeetimeForm: ["Your coffee-time introduction cannot be blank"],
+  },
+  session: { currentUserId: 1 }
+}
