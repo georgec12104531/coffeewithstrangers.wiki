@@ -1,5 +1,7 @@
 Welcome to the coffeewithstrangers wiki!
 
+coffeewithstrangers live()
+
 + [MVP List](https://github.com/georgec12104531/coffeewithstrangers/wiki/MVP)
 + [Schema](https://github.com/georgec12104531/coffeewithstrangers/wiki/Schema)
 + [Sample State](https://github.com/georgec12104531/coffeewithstrangers/wiki/Sample-State)
