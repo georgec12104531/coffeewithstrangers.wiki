@@ -1,4 +1,5 @@
-### coffeewithstrangers, is coffee and conversation, with up to five strangers at a cafe. 
+### CoffeewithStrangers
+coffeewithstrangers, is coffee and conversation, with up to five strangers at a cafe. 
 
 
 ## 1. Hosting on Heroku
