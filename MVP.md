@@ -1,3 +1,6 @@
+coffeewithstrangers, is coffee, with up to five strangers at a cafe. 
+
+
 ## 1. Hosting on Heroku
 ## 2. New User Login, New User Sign Up, Demo Login (3 Days)
 * Users can sign-in, sign-out, logout
