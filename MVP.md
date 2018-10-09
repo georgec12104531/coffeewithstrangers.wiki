@@ -10,7 +10,7 @@
 ## 5. Use Google Api to search coffee-time based on location (2 Days)
 ## 6. Coffee time Dashboard (2 Days)
 * All users can filter of all coffee-times based on location of city 
-** 7. Production README (04/13/2018, 0.5 days)
+## 7. Production README (04/13/2018, 0.5 days)
 
 
 
