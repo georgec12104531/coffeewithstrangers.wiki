@@ -5,31 +5,30 @@
         id: 1,
         body: "My mom and dad said not to talk to strangers...but here I am...",
         hostId: 1,
+        guestId:[2, 6, 25, 85, 14]
       },
       2: {
         id: 2,
         body: "Let's be real...making adult-friends is hard...",
         hostId: 93,
+        guestId:[2, 6, 25, 85, 14]
       },
       3: {
         id: 3,
         body: "Let's talk about why glue doesn't stick to the inside of the bottle...",
-        hostId: 11,
+        hostId: 45,
+        guestId:[43, 61, 85, 5, 11]
       }
     },
     users: {
       21: {
         id: 83,
-        username: "Mr.Late",
-        hostEventIds: [9, 6],
-        attendedEventIds: [2],
-        imgUrl: "asdf.jpg"
+        username: "Mr.Latte",
+         imgUrl: "asdf.jpg"
       },
       84: {
         id: 23,
         username: "Ms.StarbucksforLife",
-        hostEvenIds: [2],
-        attendedIds: [9, 4],
         imgUrl: "jkl.jpg"
       }
     }
