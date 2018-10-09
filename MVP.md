@@ -14,8 +14,10 @@ coffeewithstrangers, is coffee and conversation, with up to five strangers at a 
 * Logged in Users can update new coffee-time event
 * Logged in Users can remove their own coffee-time event 
 ## 5. Use Google Api to search coffee-time based on location (2 Days)
-## 6. Coffee time Dashboard (2 Days)
+## 6. Dashboard and Profile (2 Days)
 * All users can filter of all coffee-times based on location of city 
+* Users have see a dashboard of coffee-times in different cities
+* Users can see which events they are hosting as well as the events they are attending
 ## 7. Production README (04/13/2018, 0.5 days)
 
 
