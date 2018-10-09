@@ -9,8 +9,10 @@ coffeewithstrangers, is coffee and conversation, with up to five strangers at a 
 * Users aren't able to join/host a coffee-time without being logged in
 ## 3. Join a coffee-time (1 Day)
 * Logged in users can join a coffee-time
-## 4. Logged in users can host a coffee-time (2 Days)
-* Users can create new coffee-time
+## 4. Users can host a coffee-time (2 Days)
+* Logged in Users can create new coffee-time event
+* Logged in Users can update new coffee-time event
+* Logged in Users can remove their own coffee-time event 
 ## 5. Use Google Api to search coffee-time based on location (2 Days)
 ## 6. Coffee time Dashboard (2 Days)
 * All users can filter of all coffee-times based on location of city 
