@@ -40,6 +40,9 @@
 |host_id       |integer    |not null, foreign key                  |
 |guest_id      |integer    |not null, foreign key                  |
 |event_id      |integer    |not null, foreign key                  |
+|created_at    |datetime   |not null                               |
+|updated_at    |datetime   |not null                               |
+
 
 * index on `host_id`
 * index on `guest_id`
