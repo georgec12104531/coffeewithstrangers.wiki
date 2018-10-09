@@ -42,4 +42,4 @@
     coffeetimeForm: ["Your coffee-time introduction cannot be blank"],
   },
   session: { currentUserId: 1 }
-}
+ }
