@@ -28,7 +28,7 @@
 * index on `host_id, unique: true`
 * index on `location_id, unique: true`
 * `host_id` references `users`
-* `guest_id references `users`
+* `guest_id` references `users`
 * `location_id` references `locations, unique: true`
 
 ## `locations`
@@ -42,7 +42,7 @@
 
 * index on `host_id`
 * index on `guest_id`
-* index on `coffee_id`
+* index on `coffeetime_id`
 * `host_id references `users`
 * `guest_id references `users`
 * `coffeetime_id` references `coffee-times`
