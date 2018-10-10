@@ -47,13 +47,6 @@
 | column name  | data type | details                               |  
 |--------------|-----------|---------------------------------------|
 |id            |integer    |not null, primary key                  | 
-|location      |string     |name                                   |
+|name          |string     |not null                               |
 |created_at    |datetime   |not null                               |
 |updated_at    |datetime   |not null                               |
-
-* index on `host_id`
-* index on `guest_id`
-* index on `event_id`
-* `host_id` references `users`
-* `guest_id` references `users`
-* `event_id` references `events`
