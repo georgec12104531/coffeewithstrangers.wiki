@@ -21,7 +21,6 @@
 |id	       |integer    |not null, primary key                  |
 |description   |string	   |not null                               |
 |host_id       |integer	   |not null, indexed, foreign key, unique |
-|guest_id      |integer    |not null, indexed, foreign key         |
 |location_id   |integer    |not null, indexed, foreign key, unique |
 |created_at    |datetime   |not null                               |
 |updated_at    |datetime   |not null                               |
@@ -29,20 +28,27 @@
 * index on `host_id, unique: true`
 * index on `location_id, unique: true`
 * `host_id` references `users`
-* `guest_id` references `users`
 * `location_id` references `locations, unique: true`
+
+| column name  | data type | details              | 
+|--------------|-----------|----------------------|
+|id            |integer    |not null, primary key |
+|user_id       |integer    |not null, foreign key |
+|event_id      |integer    |not null, foreign key |
+|created_at    |datetime   |not null              |
+|updated_at    |datetime   |not null              |
+
+* `user_id` references `users`
+* `event_id` references `events`
 
 ## `locations`
 
 | column name  | data type | details                               |  
 |--------------|-----------|---------------------------------------|
 |id            |integer    |not null, primary key                  | 
-|host_id       |integer    |not null, foreign key                  |
-|guest_id      |integer    |not null, foreign key                  |
-|event_id      |integer    |not null, foreign key                  |
+|location      |string     |name                                   |
 |created_at    |datetime   |not null                               |
 |updated_at    |datetime   |not null                               |
-
 
 * index on `host_id`
 * index on `guest_id`
