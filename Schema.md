@@ -30,6 +30,7 @@
 * `host_id` references `users`
 * `location_id` references `locations, unique: true`
 
+## `event_attendence`
 | column name  | data type | details              | 
 |--------------|-----------|----------------------|
 |id            |integer    |not null, primary key |
