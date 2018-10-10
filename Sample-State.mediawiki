@@ -1,38 +1,53 @@
-
   entities: {
     events: {
       1: {
         id: 1,
         body: "My mom and dad said not to talk to strangers...but here I am...",
-        hostId: 1,
-        guestId:[2, 6, 25, 85, 14]
+        host_id: 1,
+        attendees: 4
       },
       2: {
         id: 2,
         body: "Let's be real...making adult-friends is hard...",
-        hostId: 93,
-        guestId:[2, 6, 25, 85, 14]
+        host_id: 93,
+        attendees: 2
       },
       3: {
         id: 3,
         body: "Let's talk about why glue doesn't stick to the inside of the bottle...",
-        hostId: 45,
-        guestId:[43, 61, 85, 5, 11]
+        host_id: 45,
+        attendees: 3
       }
     },
     users: {
       21: {
-        id: 83,
+        id: 21,
         username: "Mr.Latte",
-         imgUrl: "asdf.jpg"
+        imgUrl: "asdf.jpg"
       },
-      84: {
+      23: {
         id: 23,
         username: "Ms.StarbucksforLife",
         imgUrl: "jkl.jpg"
       }
-    }
-  },
+    },
+    event_attendance: {
+      1: {
+        id: 1, 
+        user_id: 2, 
+        event_id: 5
+      },
+      2: {
+        id: 2, 
+        user_id: 84, 
+        event_id: 52
+      },
+      5: {
+        id: 9, 
+        user_id: 21, 
+        event_id: 65
+      }
+    },
   ui: {
     loading: true/false
   },
