@@ -19,6 +19,7 @@
 | column name  | data type | details | 
 |--------------|-----------|---------------------------------------|
 |id	       |integer    |not null, primary key                  |
+|date          |date       |not null                               |
 |introduction  |string	   |not null                               |
 |host_id       |integer	   |not null, indexed, foreign key, unique |
 |location_id   |integer    |not null, indexed, foreign key, unique |
