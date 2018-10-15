@@ -14,13 +14,15 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `events`
+## `coffee_times`
 
 | column name  | data type | details | 
 |--------------|-----------|---------------------------------------|
 |id	       |integer    |not null, primary key                  |
 |date          |date       |not null                               |
+|address       |string     |not null                               |                               
 |introduction  |string	   |not null                               |
+|capacity      |integer    |not null                               |
 |host_id       |integer	   |not null, indexed, foreign key, unique |
 |location_id   |integer    |not null, indexed, foreign key, unique |
 |created_at    |datetime   |not null                               |
@@ -31,17 +33,17 @@
 * `host_id` references `users`
 * `location_id` references `locations, unique: true`
 
-## `event_attendence`
+## `coffee_time_attendence`
 | column name  | data type | details              | 
 |--------------|-----------|----------------------|
 |id            |integer    |not null, primary key |
 |user_id       |integer    |not null, foreign key |
-|event_id      |integer    |not null, foreign key |
+|coffee_time_id|integer    |not null, foreign key |
 |created_at    |datetime   |not null              |
 |updated_at    |datetime   |not null              |
 
 * `user_id` references `users`
-* `event_id` references `events`
+* `coffee_time_id` references `coffee_times`
 
 ## `locations`
 
