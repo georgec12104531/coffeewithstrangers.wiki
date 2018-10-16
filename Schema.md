@@ -33,7 +33,7 @@
 * `host_id` references `users`
 * `location_id` references `locations, unique: true`
 
-## `coffee_time_attendence`
+## `coffee_time_attendances`
 | column name  | data type | details              | 
 |--------------|-----------|----------------------|
 |id            |integer    |not null, primary key |
