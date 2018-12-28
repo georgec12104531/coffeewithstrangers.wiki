@@ -1,6 +1,6 @@
 Welcome to the coffeewithstrangers wiki!
 
-[coffeewithstrangers live]()
+[coffeewithstrangers live](https://coffeewithstrangers.herokuapp.com)
 
 + [MVP List](https://github.com/georgec12104531/coffeewithstrangers/wiki/MVP)
 + [Schema](https://github.com/georgec12104531/coffeewithstrangers/wiki/Schema)
